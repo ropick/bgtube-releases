@@ -1,20 +1,19 @@
 # BGTube — Unduhan APK
 
-Repo ini khusus menyediakan **APK BGTube** untuk publik. Kode sumber dikelola di
-repo privat terpisah.
+Repo ini khusus menyediakan **APK BGTube** untuk publik.
 
-BGTube adalah pemutar YouTube Android **tanpa iklan** dengan **pemutaran latar
-belakang**, mirip GoTube.
+BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
+belakang**.
 
-## Unduhan terbaru — v1.1.0
+## Unduhan terbaru — v1.1.2
 
-- **APK:** [bgtube-v1.1.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.1.0/bgtube-v1.1.0.apk)
-- **Checksum:** [bgtube-v1.1.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.1.0/bgtube-v1.1.0.apk.sha256)
-- **SHA-256:** `286e4e12d9d60dce6cf7eb449763b9060cce3a4a4711bd5cdbb9568ca68b4e68`
+- **APK:** [bgtube-v1.1.2.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.1.2/bgtube-v1.1.2.apk)
+- **Checksum:** [bgtube-v1.1.2.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.1.2/bgtube-v1.1.2.apk.sha256)
+- **SHA-256:** `f63144d61a7a588daad39aaeb2124fb3425f71a5ca7f690d36d3c3b595a34e08`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.1.0.apk`.
+1. Unduh `bgtube-v1.1.2.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -22,13 +21,13 @@ belakang**, mirip GoTube.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.1.0.apk
-# harus sama dengan isi bgtube-v1.1.0.apk.sha256
+sha256sum bgtube-v1.1.2.apk
+# harus sama dengan isi bgtube-v1.1.2.apk.sha256
 ```
 
 ## Fitur
 
-- Tanpa iklan YouTube (pre-roll, mid-roll, overlay, banner).
+- Tanpa iklan (pre-roll, mid-roll, overlay, banner).
 - Pemutaran di latar belakang dengan notifikasi kontrol.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
@@ -38,10 +37,10 @@ sha256sum bgtube-v1.1.0.apk
 
 ## Donasi
 
-https://sociabuzz.com/rofiqrp
+https://sociabuzz.com/rofiqrpk
 
 ## Catatan
 
-- APK ditandatangani dengan debug key yang sama seperti v1.0.0, sehingga bisa
-  memperbarui instalasi lama tanpa menghapus data.
-- Proyek tidak resmi dan tidak berafiliasi dengan YouTube/Google.
+- APK ditandatangani dengan debug key yang sama seperti versi sebelumnya,
+  sehingga bisa memperbarui instalasi lama tanpa menghapus data.
+- Proyek independen.
