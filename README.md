@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.0
+## Unduhan terbaru — v1.3.1
 
-- **APK:** [bgtube-v1.3.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.0/bgtube-v1.3.0.apk)
-- **Checksum:** [bgtube-v1.3.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.0/bgtube-v1.3.0.apk.sha256)
-- **SHA-256:** `54ad4eccd0675db4a9f1a0c86ddbbb6eed282bac9362f9566f2bb9e72fad4dcc`
+- **APK:** [bgtube-v1.3.1.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.1/bgtube-v1.3.1.apk)
+- **Checksum:** [bgtube-v1.3.1.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.1/bgtube-v1.3.1.apk.sha256)
+- **SHA-256:** `769949928c8c1bf356bbc94832c2cb114bebc02813d5170e97a3b864ce5ff110`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.0.apk`.
+1. Unduh `bgtube-v1.3.1.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.0.apk
-# harus sama dengan isi bgtube-v1.3.0.apk.sha256
+sha256sum bgtube-v1.3.1.apk
+# harus sama dengan isi bgtube-v1.3.1.apk.sha256
 ```
 
 ## Fitur
@@ -40,7 +40,10 @@ sha256sum bgtube-v1.3.0.apk
   berikutnya.
 - **Mode mengapung (PiP)**: tombol kembali mengecilkan video ke jendela kecil
   yang tetap bisa diputar.
-- **Tab Video dan Short terpisah**.
+- **Tab Video dan Short terpisah**. Feed Short diambil dari beberapa kueri dan
+  halaman sekaligus, jadi daftarnya cukup banyak untuk **digulir**. Video yang
+  tidak tersedia akan **dilewati otomatis** (maksimal 3 percobaan) dengan pesan
+  yang jelas.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
 - **Halaman Pengaturan**: ulangi video (loop), putar otomatis, audio saja default,
