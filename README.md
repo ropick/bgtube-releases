@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.2.0
+## Unduhan terbaru — v1.3.0
 
-- **APK:** [bgtube-v1.2.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.2.0/bgtube-v1.2.0.apk)
-- **Checksum:** [bgtube-v1.2.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.2.0/bgtube-v1.2.0.apk.sha256)
-- **SHA-256:** `59ddfdeeaa2d1bbc07fafb90b4bb8abe400bdeebd38c85a409ea98074c7e5830`
+- **APK:** [bgtube-v1.3.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.0/bgtube-v1.3.0.apk)
+- **Checksum:** [bgtube-v1.3.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.0/bgtube-v1.3.0.apk.sha256)
+- **SHA-256:** `54ad4eccd0675db4a9f1a0c86ddbbb6eed282bac9362f9566f2bb9e72fad4dcc`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.2.0.apk`.
+1. Unduh `bgtube-v1.3.0.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,18 +21,26 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.2.0.apk
-# harus sama dengan isi bgtube-v1.2.0.apk.sha256
+sha256sum bgtube-v1.3.0.apk
+# harus sama dengan isi bgtube-v1.3.0.apk.sha256
 ```
 
 ## Fitur
 
 - Tanpa iklan (pre-roll, mid-roll, overlay, banner).
-- Pemutaran di latar belakang dengan notifikasi kontrol.
+- Pemutaran di latar belakang dengan notifikasi kontrol. **Putar otomatis tetap
+  berjalan saat aplikasi di latar belakang atau layar mati**, dan notifikasi
+  pemutar dapat diketuk untuk membuka kembali aplikasi.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
 - Mode audio saja untuk menghemat kuota.
+- **Kontrol di atas video**: tombol ulangi (loop) on/off dan tombol layar penuh.
+- **Geser ke atas** pada video yang sedang diputar untuk melihat saran video
+  berikutnya.
+- **Mode mengapung (PiP)**: tombol kembali mengecilkan video ke jendela kecil
+  yang tetap bisa diputar.
+- **Tab Video dan Short terpisah**.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
 - **Halaman Pengaturan**: ulangi video (loop), putar otomatis, audio saja default,
