@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.1
+## Unduhan terbaru — v1.3.2
 
-- **APK:** [bgtube-v1.3.1.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.1/bgtube-v1.3.1.apk)
-- **Checksum:** [bgtube-v1.3.1.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.1/bgtube-v1.3.1.apk.sha256)
-- **SHA-256:** `769949928c8c1bf356bbc94832c2cb114bebc02813d5170e97a3b864ce5ff110`
+- **APK:** [bgtube-v1.3.2.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.2/bgtube-v1.3.2.apk)
+- **Checksum:** [bgtube-v1.3.2.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.2/bgtube-v1.3.2.apk.sha256)
+- **SHA-256:** `b818b93d0983a19714b84c32f439d45979d54d1edc17b916b32712cb89648350`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.1.apk`.
+1. Unduh `bgtube-v1.3.2.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.1.apk
-# harus sama dengan isi bgtube-v1.3.1.apk.sha256
+sha256sum bgtube-v1.3.2.apk
+# harus sama dengan isi bgtube-v1.3.2.apk.sha256
 ```
 
 ## Fitur
@@ -30,11 +30,14 @@ sha256sum bgtube-v1.3.1.apk
 - Tanpa iklan (pre-roll, mid-roll, overlay, banner).
 - Pemutaran di latar belakang dengan notifikasi kontrol. **Putar otomatis tetap
   berjalan saat aplikasi di latar belakang atau layar mati**, dan notifikasi
-  pemutar dapat diketuk untuk membuka kembali aplikasi.
+  pemutar dapat diketuk untuk membuka kembali aplikasi. Posisi pemutaran tetap
+  terjaga saat beralih ke latar belakang, dan **pemutaran dilanjutkan otomatis
+  dari posisi terakhir setelah koneksi internet kembali**.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
-- Mode audio saja untuk menghemat kuota.
+- Mode audio saja untuk menghemat kuota, dengan posisi pemutaran yang tetap
+  berlanjut saat mode ini diaktifkan atau dimatikan.
 - **Kontrol di atas video**: tombol ulangi (loop) on/off dan tombol layar penuh.
 - **Geser ke atas** pada video yang sedang diputar untuk melihat saran video
   berikutnya.
