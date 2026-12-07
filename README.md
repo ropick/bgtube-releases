@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.2
+## Unduhan terbaru — v1.3.3
 
-- **APK:** [bgtube-v1.3.2.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.2/bgtube-v1.3.2.apk)
-- **Checksum:** [bgtube-v1.3.2.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.2/bgtube-v1.3.2.apk.sha256)
-- **SHA-256:** `b818b93d0983a19714b84c32f439d45979d54d1edc17b916b32712cb89648350`
+- **APK:** [bgtube-v1.3.3.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.3/bgtube-v1.3.3.apk)
+- **Checksum:** [bgtube-v1.3.3.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.3/bgtube-v1.3.3.apk.sha256)
+- **SHA-256:** `a278eff9cb278bc6713df87488e08ab5995950c322482071079305bf81faeaf0`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.2.apk`.
+1. Unduh `bgtube-v1.3.3.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.2.apk
-# harus sama dengan isi bgtube-v1.3.2.apk.sha256
+sha256sum bgtube-v1.3.3.apk
+# harus sama dengan isi bgtube-v1.3.3.apk.sha256
 ```
 
 ## Fitur
@@ -36,6 +36,20 @@ sha256sum bgtube-v1.3.2.apk
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
+- **Kontrol pemutar lengkap**: pilih kualitas (Otomatis/720p/480p/360p), atur
+  kecepatan putar, pilih subtitle, bagikan video, dan buka info/deskripsi.
+- **Ketuk dua kali** sisi kiri/kanan video untuk mundur/maju 10 detik.
+- **Timer tidur** 5–60 menit.
+- **Antrean video** dengan tombol acak antrean.
+- **Halaman channel** dan **komentar video** (baca) dengan jumlah suka serta
+  komentar yang disematkan.
+- **Playlist**: membuka tautan playlist menampilkan daftar videonya.
+- **Lanjutkan menonton** di beranda; ketuk untuk melanjutkan dari titik terakhir.
+- **Menu Jelajahi** dengan kategori Trending, Live, Musik, Gaming, Film & Acara,
+  dan Podcast.
+- **Filter pencarian**: urutkan berdasarkan relevansi/terbaru/paling banyak
+  ditonton, serta saring berdasarkan tanggal unggah dan durasi.
+- **Live stream** ditandai dan dapat diputar.
 - Mode audio saja untuk menghemat kuota, dengan posisi pemutaran yang tetap
   berlanjut saat mode ini diaktifkan atau dimatikan.
 - **Kontrol di atas video**: tombol ulangi (loop) on/off dan tombol layar penuh.
