@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.5
+## Unduhan terbaru — v1.3.6
 
-- **APK:** [bgtube-v1.3.5.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.5/bgtube-v1.3.5.apk)
-- **Checksum:** [bgtube-v1.3.5.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.5/bgtube-v1.3.5.apk.sha256)
-- **SHA-256:** `4eb3a514e88932d514da9a756819eef01fc5c12cb70641187a3224b5c2cd3e1e`
+- **APK:** [bgtube-v1.3.6.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.6/bgtube-v1.3.6.apk)
+- **Checksum:** [bgtube-v1.3.6.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.6/bgtube-v1.3.6.apk.sha256)
+- **SHA-256:** `095cf6ac0f0283833867114075e4c15fa1c745f0f80637600bf0b41555871223`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.5.apk`.
+1. Unduh `bgtube-v1.3.6.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.5.apk
-# harus sama dengan isi bgtube-v1.3.5.apk.sha256
+sha256sum bgtube-v1.3.6.apk
+# harus sama dengan isi bgtube-v1.3.6.apk.sha256
 ```
 
 ## Fitur
