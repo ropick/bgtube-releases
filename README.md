@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.4
+## Unduhan terbaru — v1.3.5
 
-- **APK:** [bgtube-v1.3.4.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.4/bgtube-v1.3.4.apk)
-- **Checksum:** [bgtube-v1.3.4.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.4/bgtube-v1.3.4.apk.sha256)
-- **SHA-256:** `c5c9929d6a9d5757642ba227adcaa874485d15d18bdacfc0f3a2c3a338cde52c`
+- **APK:** [bgtube-v1.3.5.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.5/bgtube-v1.3.5.apk)
+- **Checksum:** [bgtube-v1.3.5.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.5/bgtube-v1.3.5.apk.sha256)
+- **SHA-256:** `4eb3a514e88932d514da9a756819eef01fc5c12cb70641187a3224b5c2cd3e1e`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.4.apk`.
+1. Unduh `bgtube-v1.3.5.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.4.apk
-# harus sama dengan isi bgtube-v1.3.4.apk.sha256
+sha256sum bgtube-v1.3.5.apk
+# harus sama dengan isi bgtube-v1.3.5.apk.sha256
 ```
 
 ## Fitur
@@ -59,10 +59,11 @@ sha256sum bgtube-v1.3.4.apk
   berikutnya.
 - **Mode mengapung (PiP)**: tombol kembali mengecilkan video ke jendela kecil
   yang tetap bisa diputar.
-- **Tab Video dan Short terpisah**. Feed Short diambil dari beberapa kueri dan
-  halaman sekaligus, jadi daftarnya cukup banyak untuk **digulir**. Video yang
-  tidak tersedia akan **dilewati otomatis** (maksimal 3 percobaan) dengan pesan
-  yang jelas.
+- **Tab Video dan Short terpisah**, dengan **pemutar Short layar penuh** yang
+  bisa digeser naik/turun. Setiap video diputar otomatis, video berikutnya
+  disiapkan lebih dulu, dan ketukan sekali menghentikan/memutar video. Tersedia
+  tombol bisukan suara, indikator progres, serta pesan gagal dengan tombol
+  **Coba lagi** dan **Lewati** tanpa menghentikan geseran.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
 - **Halaman Pengaturan**: ulangi video (loop), putar otomatis, audio saja default,
