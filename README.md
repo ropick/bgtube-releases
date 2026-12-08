@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.3
+## Unduhan terbaru — v1.3.4
 
-- **APK:** [bgtube-v1.3.3.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.3/bgtube-v1.3.3.apk)
-- **Checksum:** [bgtube-v1.3.3.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.3/bgtube-v1.3.3.apk.sha256)
-- **SHA-256:** `a278eff9cb278bc6713df87488e08ab5995950c322482071079305bf81faeaf0`
+- **APK:** [bgtube-v1.3.4.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.4/bgtube-v1.3.4.apk)
+- **Checksum:** [bgtube-v1.3.4.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.4/bgtube-v1.3.4.apk.sha256)
+- **SHA-256:** `c5c9929d6a9d5757642ba227adcaa874485d15d18bdacfc0f3a2c3a338cde52c`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.3.apk`.
+1. Unduh `bgtube-v1.3.4.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.3.apk
-# harus sama dengan isi bgtube-v1.3.3.apk.sha256
+sha256sum bgtube-v1.3.4.apk
+# harus sama dengan isi bgtube-v1.3.4.apk.sha256
 ```
 
 ## Fitur
@@ -32,7 +32,9 @@ sha256sum bgtube-v1.3.3.apk
   berjalan saat aplikasi di latar belakang atau layar mati**, dan notifikasi
   pemutar dapat diketuk untuk membuka kembali aplikasi. Posisi pemutaran tetap
   terjaga saat beralih ke latar belakang, dan **pemutaran dilanjutkan otomatis
-  dari posisi terakhir setelah koneksi internet kembali**.
+  dari posisi terakhir setelah koneksi internet kembali**. Jika stream terputus
+  atau tautannya kedaluwarsa, tautan stream diambil ulang otomatis dan
+  pemutaran lanjut dari posisi terakhir.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
@@ -40,7 +42,7 @@ sha256sum bgtube-v1.3.3.apk
   kecepatan putar, pilih subtitle, bagikan video, dan buka info/deskripsi.
 - **Ketuk dua kali** sisi kiri/kanan video untuk mundur/maju 10 detik.
 - **Timer tidur** 5–60 menit.
-- **Antrean video** dengan tombol acak antrean.
+- **Antrean video** bergambar (thumbnail, judul, channel, durasi) dengan tombol acak antrean; daftar "Video berikutnya" juga bergambar.
 - **Halaman channel** dan **komentar video** (baca) dengan jumlah suka serta
   komentar yang disematkan.
 - **Playlist**: membuka tautan playlist menampilkan daftar videonya.
