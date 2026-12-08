@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.7
+## Unduhan terbaru — v1.3.8
 
-- **APK:** [bgtube-v1.3.7.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.7/bgtube-v1.3.7.apk)
-- **Checksum:** [bgtube-v1.3.7.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.7/bgtube-v1.3.7.apk.sha256)
-- **SHA-256:** `854c3e114ad8636341164b924c53e1c67227b8c6145c49117d31295807cf3556`
+- **APK:** [bgtube-v1.3.8.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.8/bgtube-v1.3.8.apk)
+- **Checksum:** [bgtube-v1.3.8.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.8/bgtube-v1.3.8.apk.sha256)
+- **SHA-256:** `f96332fc79cbafc660ef77315a947029275389861595f43971f77eb800660a7f`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.7.apk`.
+1. Unduh `bgtube-v1.3.8.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.7.apk
-# harus sama dengan isi bgtube-v1.3.7.apk.sha256
+sha256sum bgtube-v1.3.8.apk
+# harus sama dengan isi bgtube-v1.3.8.apk.sha256
 ```
 
 ## Fitur
@@ -61,9 +61,12 @@ sha256sum bgtube-v1.3.7.apk
   yang tetap bisa diputar.
 - **Tab Video dan Short terpisah**, dengan **pemutar Short layar penuh** yang
   bisa digeser naik/turun. Setiap video diputar otomatis, video berikutnya
-  disiapkan lebih dulu, dan ketukan sekali menghentikan/memutar video. Tersedia
-  tombol bisukan suara, indikator progres, serta pesan gagal dengan tombol
-  **Coba lagi** dan **Lewati** tanpa menghentikan geseran.
+  disiapkan lebih dulu, dan ketukan sekali menghentikan/memutar video. Feed
+  Short diambil dari banyak kueri dan halaman agar berisi lebih banyak video,
+  menyaring konten khusus anak yang tidak dapat diputar, serta **melewati video
+  yang tidak tersedia secara otomatis** dengan batas agar tetap terkendali.
+  Tersedia tombol bisukan suara, indikator progres, serta pesan gagal dengan
+  tombol **Coba lagi** dan **Lewati** tanpa menghentikan geseran.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
 - **Halaman Pengaturan**: ulangi video (loop), putar otomatis, audio saja default,
