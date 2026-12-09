@@ -5,15 +5,15 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
 belakang**.
 
-## Unduhan terbaru — v1.3.9
+## Unduhan terbaru — v1.4.0
 
-- **APK:** [bgtube-v1.3.9.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.3.9/bgtube-v1.3.9.apk)
-- **Checksum:** [bgtube-v1.3.9.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.3.9/bgtube-v1.3.9.apk.sha256)
-- **SHA-256:** `495310172d6a09da84008c2ba947b16c04b210e7d2ec0d455c138704c0d5fea6`
+- **APK:** [bgtube-v1.4.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.0/bgtube-v1.4.0.apk)
+- **Checksum:** [bgtube-v1.4.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.0/bgtube-v1.4.0.apk.sha256)
+- **SHA-256:** `737eeeb9309363bf0f7a815eeab9f6ff6fea9128e596891de3aea6343804e2ba`
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.3.9.apk`.
+1. Unduh `bgtube-v1.4.0.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,8 +21,8 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.3.9.apk
-# harus sama dengan isi bgtube-v1.3.9.apk.sha256
+sha256sum bgtube-v1.4.0.apk
+# harus sama dengan isi bgtube-v1.4.0.apk.sha256
 ```
 
 ## Fitur
@@ -59,21 +59,12 @@ sha256sum bgtube-v1.3.9.apk
   berikutnya.
 - **Mode mengapung (PiP)**: tombol kembali mengecilkan video ke jendela kecil
   yang tetap bisa diputar.
-- **Tab Video dan Short terpisah**, dengan **pemutar Short layar penuh** yang
-  bisa digeser naik/turun. Setiap video diputar otomatis, video berikutnya
-  disiapkan lebih dulu, dan ketukan sekali menghentikan/memutar video. Feed
-  Short diambil dari banyak kueri dan halaman, **hanya menampilkan video yang
-  bisa diputar**, **menyembunyikan konten anak secara default**, dan **memuat
-  video tambahan saat mendekati akhir** agar scroll tidak berhenti. Tersedia
-  pilihan **Mode konten Short (Anak/Dewasa)** di Pengaturan; kedua mode tetap
-  menyaring konten tidak pantas. Video yang benar-benar gagal tetap menampilkan
-  pesan dengan tombol **Coba lagi** dan **Lewati** tanpa menghentikan geseran.
+- Video pendek tampil seperti video biasa dan diputar dengan pemutar standar.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
 - **Halaman Pengaturan**: ulangi video (loop), putar otomatis, audio saja default,
-  kualitas video (Otomatis/720p/480p/360p), sertakan video pendek (Short),
-  mode konten Short (Anak/Dewasa), simpan riwayat, hapus riwayat, dan hapus cache
-  beranda.
+  kualitas video (Otomatis/720p/480p/360p), simpan riwayat, hapus riwayat, dan
+  hapus cache beranda.
 - **Cek update otomatis** (maksimal sekali per 12 jam) dengan notifikasi, plus
   tombol cek manual di Pengaturan.
 - Shortcut launcher: Cari, Beranda, Donasi, dan video terakhir ditonton.
