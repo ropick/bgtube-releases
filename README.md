@@ -5,22 +5,25 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** yang **memutar video
 langsung dalam mode layar penuh**.
 
-## Unduhan terbaru — v1.4.1
+## Unduhan terbaru — v1.4.2
 
-- **APK:** [bgtube-v1.4.1.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.1/bgtube-v1.4.1.apk)
-- **Checksum:** [bgtube-v1.4.1.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.1/bgtube-v1.4.1.apk.sha256)
-- **SHA-256:** `f425b978622f098b183c165396c8ab3f1ae2811b2316b07628cf3d7baec0a91b`
+- **APK:** [bgtube-v1.4.2.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.2/bgtube-v1.4.2.apk)
+- **Checksum:** [bgtube-v1.4.2.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.2/bgtube-v1.4.2.apk.sha256)
+- **SHA-256:** `ea7210b2b1c43ef0d7a1f14eae9dfd1e355d932d20349064c9d6f3b0c5f63808`
 
-### Yang baru di 1.4.1
+### Yang baru di 1.4.2
 
-- Pemutar langsung terbuka dalam mode **layar penuh**, termasuk di Android TV/STB.
-- **Pemutaran latar belakang dan mode mengapung (PiP) dihapus.** Video dijeda
-  saat aplikasi ditinggalkan, lalu dilanjutkan dari posisi terakhir saat kembali.
-- Banner TV dan ikon peluncur menampilkan nama **BGTube**.
+- Navigasi remote Android TV/STB diperbaiki di layar pemutar:
+  - **Atas** menampilkan kontrol putar (mundur/maju/putar-jeda) sekaligus daftar
+    video berikutnya.
+  - **OK** menampilkan kontrol terlebih dahulu; tekan OK lagi untuk
+    memutar/menjeda video.
+  - **Bawah** juga menampilkan kontrol putar.
+- Fokus remote kembali ke pemutar setelah daftar video berikutnya ditutup.
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.4.1.apk`.
+1. Unduh `bgtube-v1.4.2.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -28,8 +31,8 @@ langsung dalam mode layar penuh**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.4.1.apk
-# harus sama dengan isi bgtube-v1.4.1.apk.sha256
+sha256sum bgtube-v1.4.2.apk
+# harus sama dengan isi bgtube-v1.4.2.apk.sha256
 ```
 
 ## Fitur
@@ -72,7 +75,7 @@ sha256sum bgtube-v1.4.1.apk
 - **Cek update otomatis** (maksimal sekali per 12 jam) dengan notifikasi, plus
   tombol cek manual di Pengaturan.
 - Shortcut launcher: Cari, Beranda, Donasi, dan video terakhir ditonton.
-- **Dukungan dasar Android TV/STB**: muncul di launcher TV (Leanback), bisa dipasang di perangkat tanpa layar sentuh, dan daftar punya sorotan fokus untuk navigasi remote/D-pad.
+- **Dukungan Android TV/STB**: muncul di launcher TV (Leanback), bisa dipasang di perangkat tanpa layar sentuh, dan daftar punya sorotan fokus untuk navigasi remote/D-pad. Di pemutar, **Atas** membuka kontrol putar dan daftar video berikutnya, sedangkan **OK** menampilkan kontrol lebih dulu.
 
 ## Donasi
 
