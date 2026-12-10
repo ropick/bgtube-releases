@@ -2,18 +2,25 @@
 
 Repo ini khusus menyediakan **APK BGTube** untuk publik.
 
-BGTube adalah pemutar video Android **tanpa iklan** dengan **pemutaran latar
-belakang**.
+BGTube adalah pemutar video Android **tanpa iklan** yang **memutar video
+langsung dalam mode layar penuh**.
 
-## Unduhan terbaru — v1.4.0
+## Unduhan terbaru — v1.4.1
 
-- **APK:** [bgtube-v1.4.0.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.0/bgtube-v1.4.0.apk)
-- **Checksum:** [bgtube-v1.4.0.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.0/bgtube-v1.4.0.apk.sha256)
-- **SHA-256:** `737eeeb9309363bf0f7a815eeab9f6ff6fea9128e596891de3aea6343804e2ba`
+- **APK:** [bgtube-v1.4.1.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.1/bgtube-v1.4.1.apk)
+- **Checksum:** [bgtube-v1.4.1.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.1/bgtube-v1.4.1.apk.sha256)
+- **SHA-256:** `f425b978622f098b183c165396c8ab3f1ae2811b2316b07628cf3d7baec0a91b`
+
+### Yang baru di 1.4.1
+
+- Pemutar langsung terbuka dalam mode **layar penuh**, termasuk di Android TV/STB.
+- **Pemutaran latar belakang dan mode mengapung (PiP) dihapus.** Video dijeda
+  saat aplikasi ditinggalkan, lalu dilanjutkan dari posisi terakhir saat kembali.
+- Banner TV dan ikon peluncur menampilkan nama **BGTube**.
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.4.0.apk`.
+1. Unduh `bgtube-v1.4.1.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -21,20 +28,18 @@ belakang**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.4.0.apk
-# harus sama dengan isi bgtube-v1.4.0.apk.sha256
+sha256sum bgtube-v1.4.1.apk
+# harus sama dengan isi bgtube-v1.4.1.apk.sha256
 ```
 
 ## Fitur
 
 - Tanpa iklan (pre-roll, mid-roll, overlay, banner).
-- Pemutaran di latar belakang dengan notifikasi kontrol. **Putar otomatis tetap
-  berjalan saat aplikasi di latar belakang atau layar mati**, dan notifikasi
-  pemutar dapat diketuk untuk membuka kembali aplikasi. Posisi pemutaran tetap
-  terjaga saat beralih ke latar belakang, dan **pemutaran dilanjutkan otomatis
-  dari posisi terakhir setelah koneksi internet kembali**. Jika stream terputus
-  atau tautannya kedaluwarsa, tautan stream diambil ulang otomatis dan
-  pemutaran lanjut dari posisi terakhir.
+- Pemutaran **hanya di latar depan**: video otomatis dijeda saat aplikasi
+  ditinggalkan atau layar dimatikan, lalu dilanjutkan dari posisi terakhir saat
+  kembali. Jika stream terputus atau tautannya kedaluwarsa, tautan stream diambil
+  ulang otomatis dan **pemutaran lanjut otomatis dari posisi terakhir setelah
+  koneksi internet kembali**.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
@@ -55,10 +60,9 @@ sha256sum bgtube-v1.4.0.apk
 - Mode audio saja untuk menghemat kuota, dengan posisi pemutaran yang tetap
   berlanjut saat mode ini diaktifkan atau dimatikan.
 - **Kontrol di atas video**: tombol ulangi (loop) on/off dan tombol layar penuh.
+  Pemutar langsung terbuka dalam mode layar penuh.
 - **Geser ke atas** pada video yang sedang diputar untuk melihat saran video
   berikutnya.
-- **Mode mengapung (PiP)**: tombol kembali mengecilkan video ke jendela kecil
-  yang tetap bisa diputar.
 - Video pendek tampil seperti video biasa dan diputar dengan pemutar standar.
 - **Putar otomatis** video terkait dari kategori yang sama setelah video selesai,
   dengan hitung mundur 5 detik serta tombol **Batal** dan **Putar sekarang**.
