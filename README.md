@@ -5,25 +5,22 @@ Repo ini khusus menyediakan **APK BGTube** untuk publik.
 BGTube adalah pemutar video Android **tanpa iklan** yang **memutar video
 langsung dalam mode layar penuh**.
 
-## Unduhan terbaru — v1.4.2
+## Unduhan terbaru — v1.4.3
 
-- **APK:** [bgtube-v1.4.2.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.2/bgtube-v1.4.2.apk)
-- **Checksum:** [bgtube-v1.4.2.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.2/bgtube-v1.4.2.apk.sha256)
-- **SHA-256:** `ea7210b2b1c43ef0d7a1f14eae9dfd1e355d932d20349064c9d6f3b0c5f63808`
+- **APK:** [bgtube-v1.4.3.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.3/bgtube-v1.4.3.apk)
+- **Checksum:** [bgtube-v1.4.3.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.3/bgtube-v1.4.3.apk.sha256)
+- **SHA-256:** `5e84680f3e0780b830e4db0b866103186499baae3cb9418fd5577a8651615d42`
 
-### Yang baru di 1.4.2
+### Yang baru di 1.4.3
 
-- Navigasi remote Android TV/STB diperbaiki di layar pemutar:
-  - **Atas** menampilkan kontrol putar (mundur/maju/putar-jeda) sekaligus daftar
-    video berikutnya.
-  - **OK** menampilkan kontrol terlebih dahulu; tekan OK lagi untuk
-    memutar/menjeda video.
-  - **Bawah** juga menampilkan kontrol putar.
-- Fokus remote kembali ke pemutar setelah daftar video berikutnya ditutup.
+- Tombol **mundur 10 detik** dan **maju 10 detik** di pemutar kini diaktifkan
+  secara eksplisit (termasuk di kontrol remote TV/STB).
+- Jarak lompat disamakan dengan gestur ketuk dua kali (10 detik).
+- Tampilan kontrol pemutar dibuat sedikit lebih lama agar lebih nyaman dipakai.
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.4.2.apk`.
+1. Unduh `bgtube-v1.4.3.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -31,8 +28,8 @@ langsung dalam mode layar penuh**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.4.2.apk
-# harus sama dengan isi bgtube-v1.4.2.apk.sha256
+sha256sum bgtube-v1.4.3.apk
+# harus sama dengan isi bgtube-v1.4.3.apk.sha256
 ```
 
 ## Fitur
