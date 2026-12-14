@@ -6,26 +6,26 @@ BGTube adalah pemutar video Android **tanpa iklan** dengan tampilan yang
 **menyesuaikan perangkat**: layar penuh di Android TV/STB dan tampilan normal di
 ponsel.
 
-## Unduhan terbaru — v1.4.6
+## Unduhan terbaru — v1.4.7
 
-- **APK:** [bgtube-v1.4.6.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.6/bgtube-v1.4.6.apk)
-- **Checksum:** [bgtube-v1.4.6.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.6/bgtube-v1.4.6.apk.sha256)
-- **SHA-256:** `0f17e550d68897da8a49c08cc7cf163dba5f6a17e95c23271ae47ed3ed3b46df`
+- **APK:** [bgtube-v1.4.7.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.7/bgtube-v1.4.7.apk)
+- **Checksum:** [bgtube-v1.4.7.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.7/bgtube-v1.4.7.apk.sha256)
+- **SHA-256:** `f249150dd3877ac1bb481797f386e24e1063e9e6199213b364fb55eb76ca524d`
 
-### Yang baru di 1.4.6
+### Yang baru di 1.4.7
 
-- Pemutaran latar belakang di ponsel: audio tetap berjalan saat layar dimatikan
-  atau aplikasi ditinggalkan, lengkap dengan notifikasi media dan kontrol kunci
-  layar.
-- Label notifikasi dan kontrol dipaksa **berbahasa Indonesia**, tidak lagi
-  mengikuti bahasa sistem ponsel.
-- Pemutaran dijeda saat layar BGTube lain dibuka, lalu dilanjutkan lagi saat
-  kembali, sehingga tidak ada dua pemutar berjalan bersamaan.
+- Saat pertama dibuka, aplikasi memberi tahu bahwa label notifikasi dan kontrol
+  pemutaran disetel ke Bahasa Indonesia, lalu meminta pengguna memilih
+  **Terima** atau **Tolak**.
+- **Terima** memakai label Bahasa Indonesia; **Tolak** mengikuti bahasa HP.
+  Pilihan disimpan dan pemberitahuan hanya muncul sekali.
+- Pemutaran latar belakang di ponsel tetap berjalan saat layar dimatikan atau
+  aplikasi ditinggalkan, lengkap dengan notifikasi media dan kontrol kunci layar.
 - Android TV/STB tetap layar penuh dan tanpa pemutaran latar belakang.
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.4.6.apk`.
+1. Unduh `bgtube-v1.4.7.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -33,8 +33,8 @@ ponsel.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.4.6.apk
-# harus sama dengan isi bgtube-v1.4.6.apk.sha256
+sha256sum bgtube-v1.4.7.apk
+# harus sama dengan isi bgtube-v1.4.7.apk.sha256
 ```
 
 ## Fitur
@@ -42,11 +42,13 @@ sha256sum bgtube-v1.4.6.apk
 - Tanpa iklan (pre-roll, mid-roll, overlay, banner).
 - **Pemutaran latar belakang di ponsel**: audio tetap berjalan saat layar
   dimatikan atau aplikasi ditinggalkan, dengan notifikasi media dan kontrol
-  kunci layar berbahasa Indonesia. Di **Android TV/STB** video dijeda saat
-  pemutar ditinggalkan (tanpa pemutaran latar belakang), lalu dilanjutkan dari
-  posisi terakhir saat kembali. Jika stream terputus atau tautannya kedaluwarsa,
-  tautan stream diambil ulang otomatis dan **pemutaran lanjut otomatis dari
-  posisi terakhir setelah koneksi internet kembali**.
+  kunci layar. Saat pertama dipakai, pengguna diberi tahu dan dapat memilih
+  apakah label notifikasi memakai Bahasa Indonesia atau mengikuti bahasa HP. Di
+  **Android TV/STB** video dijeda saat pemutar ditinggalkan (tanpa pemutaran
+  latar belakang), lalu dilanjutkan dari posisi terakhir saat kembali. Jika
+  stream terputus atau tautannya kedaluwarsa, tautan stream diambil ulang
+  otomatis dan **pemutaran lanjut otomatis dari posisi terakhir setelah koneksi
+  internet kembali**.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
