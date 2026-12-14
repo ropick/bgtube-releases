@@ -2,25 +2,30 @@
 
 Repo ini khusus menyediakan **APK BGTube** untuk publik.
 
-BGTube adalah pemutar video Android **tanpa iklan** yang **memutar video
-langsung dalam mode layar penuh**.
+BGTube adalah pemutar video Android **tanpa iklan** dengan tampilan yang
+**menyesuaikan perangkat**: layar penuh di Android TV/STB dan tampilan normal di
+ponsel.
 
-## Unduhan terbaru — v1.4.3
+## Unduhan terbaru — v1.4.6
 
-- **APK:** [bgtube-v1.4.3.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.3/bgtube-v1.4.3.apk)
-- **Checksum:** [bgtube-v1.4.3.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.3/bgtube-v1.4.3.apk.sha256)
-- **SHA-256:** `5e84680f3e0780b830e4db0b866103186499baae3cb9418fd5577a8651615d42`
+- **APK:** [bgtube-v1.4.6.apk](https://github.com/ropick/bgtube-releases/releases/download/v1.4.6/bgtube-v1.4.6.apk)
+- **Checksum:** [bgtube-v1.4.6.apk.sha256](https://github.com/ropick/bgtube-releases/releases/download/v1.4.6/bgtube-v1.4.6.apk.sha256)
+- **SHA-256:** `0f17e550d68897da8a49c08cc7cf163dba5f6a17e95c23271ae47ed3ed3b46df`
 
-### Yang baru di 1.4.3
+### Yang baru di 1.4.6
 
-- Tombol **mundur 10 detik** dan **maju 10 detik** di pemutar kini diaktifkan
-  secara eksplisit (termasuk di kontrol remote TV/STB).
-- Jarak lompat disamakan dengan gestur ketuk dua kali (10 detik).
-- Tampilan kontrol pemutar dibuat sedikit lebih lama agar lebih nyaman dipakai.
+- Pemutaran latar belakang di ponsel: audio tetap berjalan saat layar dimatikan
+  atau aplikasi ditinggalkan, lengkap dengan notifikasi media dan kontrol kunci
+  layar.
+- Label notifikasi dan kontrol dipaksa **berbahasa Indonesia**, tidak lagi
+  mengikuti bahasa sistem ponsel.
+- Pemutaran dijeda saat layar BGTube lain dibuka, lalu dilanjutkan lagi saat
+  kembali, sehingga tidak ada dua pemutar berjalan bersamaan.
+- Android TV/STB tetap layar penuh dan tanpa pemutaran latar belakang.
 
 ## Cara pasang
 
-1. Unduh `bgtube-v1.4.3.apk`.
+1. Unduh `bgtube-v1.4.6.apk`.
 2. Buka berkas APK di perangkat Android.
 3. Aktifkan **Install unknown apps** untuk aplikasi file/browser jika diminta.
 4. Pasang. Jika versi lama sudah terpasang, APK ini akan memperbaruinya langsung.
@@ -28,18 +33,20 @@ langsung dalam mode layar penuh**.
 ## Verifikasi unduhan
 
 ```bash
-sha256sum bgtube-v1.4.3.apk
-# harus sama dengan isi bgtube-v1.4.3.apk.sha256
+sha256sum bgtube-v1.4.6.apk
+# harus sama dengan isi bgtube-v1.4.6.apk.sha256
 ```
 
 ## Fitur
 
 - Tanpa iklan (pre-roll, mid-roll, overlay, banner).
-- Pemutaran **hanya di latar depan**: video otomatis dijeda saat aplikasi
-  ditinggalkan atau layar dimatikan, lalu dilanjutkan dari posisi terakhir saat
-  kembali. Jika stream terputus atau tautannya kedaluwarsa, tautan stream diambil
-  ulang otomatis dan **pemutaran lanjut otomatis dari posisi terakhir setelah
-  koneksi internet kembali**.
+- **Pemutaran latar belakang di ponsel**: audio tetap berjalan saat layar
+  dimatikan atau aplikasi ditinggalkan, dengan notifikasi media dan kontrol
+  kunci layar berbahasa Indonesia. Di **Android TV/STB** video dijeda saat
+  pemutar ditinggalkan (tanpa pemutaran latar belakang), lalu dilanjutkan dari
+  posisi terakhir saat kembali. Jika stream terputus atau tautannya kedaluwarsa,
+  tautan stream diambil ulang otomatis dan **pemutaran lanjut otomatis dari
+  posisi terakhir setelah koneksi internet kembali**.
 - Beranda trending + cache lokal.
 - Saran pencarian saat mengetik.
 - Indikator buffering dan pesan jaringan lambat.
@@ -60,7 +67,8 @@ sha256sum bgtube-v1.4.3.apk
 - Mode audio saja untuk menghemat kuota, dengan posisi pemutaran yang tetap
   berlanjut saat mode ini diaktifkan atau dimatikan.
 - **Kontrol di atas video**: tombol ulangi (loop) on/off dan tombol layar penuh.
-  Pemutar langsung terbuka dalam mode layar penuh.
+  Di Android TV/STB pemutar langsung terbuka layar penuh; di ponsel tampil
+  normal dan layar penuh dapat diaktifkan lewat tombol.
 - **Geser ke atas** pada video yang sedang diputar untuk melihat saran video
   berikutnya.
 - Video pendek tampil seperti video biasa dan diputar dengan pemutar standar.
